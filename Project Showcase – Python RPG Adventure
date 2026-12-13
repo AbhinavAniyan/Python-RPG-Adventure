@@ -1,0 +1,58 @@
+# Project Showcase – Python RPG Adventure
+
+## Overview
+
+A Python-based fantasy role-playing game featuring character creation, turn-based combat, enemy encounters, and player progression.
+
+## Gameplay
+
+Players can choose their character class, explore battles, use combat skills, collect rewards, purchase equipment, and save their game progress.
+
+## Technologies Used
+
+- Python – Core game development
+- Object-Oriented Programming – Player and game structure
+- JSON – Game progress storage
+- Random Module – Enemy generation
+
+## Key Features
+
+- Character creation with multiple classes
+- Turn-based combat system
+- Enemy encounters and combat skills
+- Weapons, armor, and potions
+- Inventory and shop management
+- XP and level progression
+- Save and load game functionality
+
+## Project Files
+
+- `main.py` – Main game interface
+- `player.py` – Player character management
+- `enemy.py` – Enemy generation
+- `weapons.py` – Weapon data
+- `armor.py` – Armor data
+- `potions.py` – Potion management
+- `skills.py` – Character abilities
+- `battle.py` – Combat system
+- `inventory.py` – Inventory management
+- `shop.py` – In-game shop
+- `leveling.py` – Player progression
+- `bosses.py` – Boss data and attacks
+- `save_load.py` – Save and load functionality
+
+## How to Run
+
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Run the following command:
+
+`python main.py`
+
+## Project Context
+
+Developed as a Python project to practice programming fundamentals, modular development, and game logic implementation.
+
+**Created by:** Abhinav Aniyan
+
+[GitHub Profile](https://github.com/AbhinavAniyan)
