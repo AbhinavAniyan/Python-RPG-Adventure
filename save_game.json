@@ -1,0 +1,17 @@
+{
+    "name": "3",
+    "character_class": "Mage",
+    "level": 1,
+    "xp": 0,
+    "hp": 90,
+    "max_hp": 90,
+    "mana": 150,
+    "max_mana": 150,
+    "attack": 35,
+    "defense": 10,
+    "gold": 100,
+    "inventory": [],
+    "potions": [],
+    "enemies_defeated": 0,
+    "bosses_defeated": 0
+}
